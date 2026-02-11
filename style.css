@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+body{
+    display: grid;
+    margin: 5px;
+    background-color: #333;
+    /* height: 1000px; */
+}
+
+#container{
+    text-align: center;
+    /* justify-content: center;
+    align-items: center; */
+    padding-top: 200px;
+    margin-left: 20%;
+    margin-right: 20%;
+    /* padding-left: 200px;
+    max-width: 70%; */
+}
+
+#word{
+    display: inline-flex;
+    color: #9f9999;
+    font-size: 2rem;
+    font-family: "Ubuntu Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+    padding: 25px;
+    /* align-items: center;
+    justify-content: center;
+    text-align: center; */
+    /* border-radius: 25%; */
+}
+
+#word:hover{
+    /* border: 1px solid; */
+    box-shadow: inset 0px 0px 2px 0px;
+}
+
+#sideMenu{
+    display: grid;
+    position: absolute;
+    top: 250px;
+    right: 20px;
+    max-width: fit-content;
+    /* border: 2px solid; */
+}
+
+#sideMenu span{
+    border-top: 1px solid;
+    font-family: "Open Sans Regular", sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    color: #9f9999;
+    border-color:#bbb6b63c;
+    padding: 5px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+#sideMenu span:hover{
+    background-color: rgb(82, 82, 82);
+}
+
+#layouts{
+    border-bottom: 1px solid;
+}
+
+a{
+    text-decoration: none;
+    color: #9f9999;
+}
+
+#keyboardContainer{
+    display: inline-block;
+    position: absolute;
+    left: 500px;
+    bottom: 100px;
+    padding: 8px;
+    border-radius: 10px;
+    background-color: #5a5a5a6a;
+}
+
+.row1 div{
+    width: 30px;
+    height: 30px;
+}
+
+#backspaceKey{
+    width: 70px;
+}
+
+.row2 div{
+    width: 30px;
+    height: 30px;
+}
+
+#tabKey{
+    width: 50px;
+}
+#backwardSlashKey{
+    width: 50px;
+}
+
+.row3 div{
+    width: 30px;
+    height: 30px;
+}
+
+#capslockKey{
+    width: 60px;
+}
+
+#enterKey{
+    width: 72px;
+}
+
+.row4 div{
+    width: 30px;
+    height: 30px;
+}
+
+#shift1Key{
+    width: 75px;
+}
+
+#shift2Key{
+    width: 89px;
+}
+
+.row5 div{
+    width: 50px;
+    height: 30px;
+}
+#spaceKey{
+    width: 278px;
+}
+#keyboardContainer div{
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#keyboardContainer div div{
+    margin: 1px;
+    background-color: #617a58;
+    color: white;
+}
+
